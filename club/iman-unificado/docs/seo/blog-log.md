@@ -52,3 +52,4 @@ Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-11-09: /recursos/mejores-erp-para-pymes-argentina/ (Search Console y Bing URL Inspection)
 - 2026-11-16: /recursos/como-hacer-codigo-qr-carta-restaurante/ y /recursos/mejor-ia-para-contadores/ (Search Console y Bing); /recursos/como-cobrar-con-mercado-pago/ (solo Search Console: Bing ya la tenía indexada)
 - 2026-11-23: /recursos/mejor-chatbot-para-whatsapp/ (solo Search Console: la sesión de Bing Webmaster venció). /recursos/que-es-control-de-stock/ y /recursos/mejores-software-contables-argentina/ ya estaban indexadas en Google, no se pidieron
+- 2026-11-30: /recursos/modelo-de-negocio-de-suscripcion/ (solo Search Console: la sesión de Bing Webmaster sigue vencida). /recursos/app-de-pedidos-gratis/ y /recursos/que-es-la-automatizacion-contable/ ya estaban indexadas en Google, no se pidieron
