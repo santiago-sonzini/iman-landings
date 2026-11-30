@@ -43,6 +43,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-11-25 | erp-para-distribuidoras-argentina | Enlace a la guía nueva con el texto «app de pedidos gratis» | Actualización de guía existente |
 | 2026-11-27 | que-es-la-automatizacion-contable | Qué es la automatización contable y cómo aplicarla en un estudio: cinco etapas, pasos para empezar, herramientas (Gauss, Xubio Comprobantes IA, Onvio) y límites de la IA (aprender) | Nuevo · guía práctica · Gauss contadores · palabra «qué es la automatización contable» · gc-04 |
 | 2026-11-27 | mejor-ia-para-contadores | Enlace a la guía nueva con el texto «qué es la automatización contable» | Actualización de guía existente |
+| 2026-11-30 | modelo-de-negocio-de-suscripcion | Modelo de negocio de suscripción: ejemplos para tu local (consumo incluido, caja, club de beneficios, servicio), cómo poner el precio con el peor caso y cómo cobrarlo con Mercado Pago (aprender) | Nuevo · guía práctica · imán Suscripciones · palabra «modelo de negocio de suscripción ejemplos» · sus-05 (y sus-01) |
+| 2026-11-30 | plataformas-de-suscripciones-para-comercios-argentina | Enlace a la guía nueva con el texto «modelo de negocio de suscripción» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
