@@ -47,6 +47,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-11-30 | plataformas-de-suscripciones-para-comercios-argentina | Enlace a la guía nueva con el texto «modelo de negocio de suscripción» | Actualización de guía existente |
 | 2026-12-02 | sistema-para-restaurante-gratuito | Sistema para restaurante gratuito: qué dan Loyverse, Odoo, el Perfil de Negocio de Google, WhatsApp Business y Comprobantes en línea de ARCA, cuándo dejan de alcanzar y qué sistemas pos pagos comparar (Fudo, Bistrosoft, Maxirest) (aprender) | Nuevo · guía «lo gratis y cuándo deja de alcanzar» · IMÁN gastronomía · palabra «sistema para restaurante gratuito» · gas-06 (y gas-05) |
 | 2026-12-02 | carta-digital-qr-restaurantes-argentina | Enlace a la guía nueva con el texto «sistema para restaurante gratuito» | Actualización de guía existente |
+| 2026-12-04 | como-hacer-pedidos-a-proveedores | Cómo hacer pedidos a proveedores: qué datos lleva el pedido, punto de pedido en cinco pasos, plantilla y calendario en Excel o Google Sheets, y cuándo pasar a reglas de reabastecimiento o a un sistema (aprender) | Nuevo · guía práctica · Gauss Supply · palabra «cómo hacer pedidos a proveedores» · gs-02 (y gs-06) |
+| 2026-12-04 | que-es-control-de-stock | Enlace a la guía nueva con el texto «cómo hacer pedidos a proveedores» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
