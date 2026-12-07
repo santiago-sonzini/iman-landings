@@ -49,6 +49,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-02 | carta-digital-qr-restaurantes-argentina | Enlace a la guía nueva con el texto «sistema para restaurante gratuito» | Actualización de guía existente |
 | 2026-12-04 | como-hacer-pedidos-a-proveedores | Cómo hacer pedidos a proveedores: qué datos lleva el pedido, punto de pedido en cinco pasos, plantilla y calendario en Excel o Google Sheets, y cuándo pasar a reglas de reabastecimiento o a un sistema (aprender) | Nuevo · guía práctica · Gauss Supply · palabra «cómo hacer pedidos a proveedores» · gs-02 (y gs-06) |
 | 2026-12-04 | que-es-control-de-stock | Enlace a la guía nueva con el texto «cómo hacer pedidos a proveedores» | Actualización de guía existente |
+| 2026-12-07 | que-es-una-membresia | Qué es una membresía: las cuatro piezas (socio, beneficio, cuota, credencial), membresía vs suscripción vs puntos, tipos para comercios, qué necesita un sistema de membresías y cómo armarla paso a paso (aprender) | Nuevo · guía práctica · imán Suscripciones · palabra «qué es una membresía» · sus-02 (y sus-03) |
+| 2026-12-07 | modelo-de-negocio-de-suscripcion | Enlace a la guía nueva con el texto «qué es una membresía» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
