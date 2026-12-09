@@ -51,6 +51,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-04 | que-es-control-de-stock | Enlace a la guía nueva con el texto «cómo hacer pedidos a proveedores» | Actualización de guía existente |
 | 2026-12-07 | que-es-una-membresia | Qué es una membresía: las cuatro piezas (socio, beneficio, cuota, credencial), membresía vs suscripción vs puntos, tipos para comercios, qué necesita un sistema de membresías y cómo armarla paso a paso (aprender) | Nuevo · guía práctica · imán Suscripciones · palabra «qué es una membresía» · sus-02 (y sus-03) |
 | 2026-12-07 | modelo-de-negocio-de-suscripcion | Enlace a la guía nueva con el texto «qué es una membresía» | Actualización de guía existente |
+| 2026-12-09 | pasos-para-implementar-un-erp | Pasos para implementar un ERP en una empresa: los siete pasos (objetivo, relevamiento, elección, datos, pruebas, capacitación, salida en vivo), qué cambia en una pyme, errores comunes y cómo conectar el ERP con la tienda o WhatsApp sin cambiar de sistema (aprender) | Nuevo · guía práctica · IMÁN software y automatización · palabra «pasos para implementar un erp» · iman-07 (parcial: la sección «conectar el ERP con el resto») |
+| 2026-12-09 | mejores-erp-para-pymes-argentina | Enlace a la guía nueva con el texto «pasos para implementar un ERP» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
