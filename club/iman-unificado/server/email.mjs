@@ -5,7 +5,7 @@ const serviceList=lead => lead.servicios?.length ? lead.servicios : [lead.servic
 // V1 identity: neutral dark surfaces, sans-serif titles and the original gradient-accent wordmark.
 const INK='#f2f2f2', MUTED='#aaa8b0', ACCENT='#c7bcdf', CARD='#121212', LINE='#303034';
 const TITLE_FONT="Arial,Helvetica,sans-serif", SANS="Arial,Helvetica,sans-serif";
-const WHATSAPP_URL='https://wa.me/5493535189997';
+const WHATSAPP_URL='https://wa.me/5493517647182';
 const paragraph=text=>`<p style="font-family:${SANS};font-size:15px;line-height:1.75;color:#c6c4cb;margin:0 0 18px">${text}</p>`;
 const heading=text=>`<h1 class="email-title" style="font-family:${TITLE_FONT};font-size:38px;font-weight:500;line-height:1.12;letter-spacing:-1.3px;margin:0 0 24px;color:${INK}">${text}</h1>`;
 const eyebrow=text=>`<p style="margin:0 0 16px;font-family:'Courier New',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:${ACCENT}">${text}</p>`;

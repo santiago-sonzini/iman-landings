@@ -19,7 +19,7 @@
     try { url = new URL(link.href, location.href); } catch (_) { return; }
     const sampleAction = url.origin === location.origin && url.hash === '#demo-mensaje';
     const whatsapp = url.hostname === 'wa.me' || url.hostname.endsWith('.whatsapp.com') || url.protocol === 'whatsapp:';
-    const officialContact = url.hostname === 'wa.me' && url.pathname.replace(/\//g, '') === '5493535189997';
+    const officialContact = url.hostname === 'wa.me' && url.pathname.replace(/\//g, '') === '5493517647182';
     if (sampleAction || (whatsapp && !officialContact)) {
       event.preventDefault();
       event.stopImmediatePropagation();

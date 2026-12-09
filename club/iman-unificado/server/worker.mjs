@@ -59,9 +59,9 @@ const handleContact=createContactHandler({sendMail,startChat});
 const handleBlin=createBlinHandler({sendLead,sendMail});
 const handleBooking=createBookingHandler({sendMail,agenda});
 const handleNewsletter=createNewsletterHandler({sendMail});
-const WHATSAPP_FROM_INSTAGRAM='https://wa.me/5493535189997?text='+encodeURIComponent('Hola, vengo de Instagram y quiero info');
+const WHATSAPP_FROM_INSTAGRAM='https://wa.me/5493517647182?text='+encodeURIComponent('Hola, vengo de Instagram y quiero info');
 // Short link for Gauss (iman.ar/gauss/wa): "quiero info" is what the assistant recognizes as a lead, and it names the product.
-const WHATSAPP_GAUSS='https://wa.me/5493535189997?text='+encodeURIComponent('Hola, quiero info de Gauss para las compras de mi empresa.');
+const WHATSAPP_GAUSS='https://wa.me/5493517647182?text='+encodeURIComponent('Hola, quiero info de Gauss para las compras de mi empresa.');
 const AGENDA='https://agenda.iman.ar/';
 
 export default {

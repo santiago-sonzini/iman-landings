@@ -204,7 +204,7 @@
       errorBox.append(p);
       if(error.code==='rate_limited'&&error.retryAfter){const wait=document.createElement('p');wait.textContent=`Podés volver a intentar en ${Math.ceil(error.retryAfter/60)} min.`;errorBox.append(wait);}
       if(error.code==='delivery_failed'&&error.retryable===false){const note=document.createElement('p');note.textContent='Para evitar un envío duplicado, esta consulta no se reenviará automáticamente. Podés continuar por WhatsApp o la agenda.';errorBox.append(note);}
-      const contact=document.createElement('a');contact.href='https://wa.me/5493535189997';contact.textContent='Continuar por WhatsApp';contact.target='_blank';contact.rel='noopener';errorBox.append(contact);
+      const contact=document.createElement('a');contact.href='https://wa.me/5493517647182';contact.textContent='Continuar por WhatsApp';contact.target='_blank';contact.rel='noopener';errorBox.append(contact);
       window.imanTrack?.('form_error',{reason:'submission_failed'});
     } finally {clearTimeout(timeout);if(!sent)setBusy(false);}
   });

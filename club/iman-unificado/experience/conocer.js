@@ -9,7 +9,7 @@
   if(!view)return;
   // The onboarding's box: the whole page on /conocer/, the dark sheet under IMÁN on the home.
   const root=view.closest('[data-cn]')||document.body;
-  const AGENDA='https://agenda.iman.ar/', WA='https://wa.me/5493535189997';
+  const AGENDA='https://agenda.iman.ar/', WA='https://wa.me/5493517647182';
 
   /* ---------- Content ---------- */
 

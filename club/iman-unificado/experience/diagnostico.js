@@ -4,7 +4,7 @@
   'use strict';
   const quiz=document.querySelector('#quiz');
   if(!quiz)return;
-  const AGENDA='https://agenda.iman.ar/', WA='https://wa.me/5493535189997';
+  const AGENDA='https://agenda.iman.ar/', WA='https://wa.me/5493517647182';
 
   /* ---------- Content ---------- */
 
