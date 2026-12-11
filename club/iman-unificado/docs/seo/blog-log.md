@@ -53,6 +53,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-07 | modelo-de-negocio-de-suscripcion | Enlace a la guía nueva con el texto «qué es una membresía» | Actualización de guía existente |
 | 2026-12-09 | pasos-para-implementar-un-erp | Pasos para implementar un ERP en una empresa: los siete pasos (objetivo, relevamiento, elección, datos, pruebas, capacitación, salida en vivo), qué cambia en una pyme, errores comunes y cómo conectar el ERP con la tienda o WhatsApp sin cambiar de sistema (aprender) | Nuevo · guía práctica · IMÁN software y automatización · palabra «pasos para implementar un erp» · iman-07 (parcial: la sección «conectar el ERP con el resto») |
 | 2026-12-09 | mejores-erp-para-pymes-argentina | Enlace a la guía nueva con el texto «pasos para implementar un ERP» | Actualización de guía existente |
+| 2026-12-11 | software-gratis-de-contabilidad | Software gratis de contabilidad: qué dan sin pagar Xubio (Empresa Gratis y Estudio Gratis), Odoo, GnuCash, Alinea y Comprobantes en línea de ARCA, cuándo dejan de alcanzar a un estudio contable y qué mirar al pasar a uno pago (aprender) | Nuevo · guía «lo gratis y cuándo deja de alcanzar» · Gauss contadores · palabra «software gratis de contabilidad» · gc-01 (parcial: el portal de documentación gratis de Alinea que citó ChatGPT) |
+| 2026-12-11 | mejores-software-contables-argentina | Enlace a la guía nueva con el texto «software gratis de contabilidad» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
