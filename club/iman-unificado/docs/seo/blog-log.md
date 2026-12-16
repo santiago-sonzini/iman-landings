@@ -55,6 +55,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-09 | mejores-erp-para-pymes-argentina | Enlace a la guía nueva con el texto «pasos para implementar un ERP» | Actualización de guía existente |
 | 2026-12-11 | software-gratis-de-contabilidad | Software gratis de contabilidad: qué dan sin pagar Xubio (Empresa Gratis y Estudio Gratis), Odoo, GnuCash, Alinea y Comprobantes en línea de ARCA, cuándo dejan de alcanzar a un estudio contable y qué mirar al pasar a uno pago (aprender) | Nuevo · guía «lo gratis y cuándo deja de alcanzar» · Gauss contadores · palabra «software gratis de contabilidad» · gc-01 (parcial: el portal de documentación gratis de Alinea que citó ChatGPT) |
 | 2026-12-11 | mejores-software-contables-argentina | Enlace a la guía nueva con el texto «software gratis de contabilidad» | Actualización de guía existente |
+| 2026-12-16 | sistema-para-distribuidora-de-alimentos | Sistema para distribuidora de alimentos: lotes, vencimientos y trazabilidad (Código Alimentario), envases, reparto con cobranza, cinco pruebas para la demo y seis opciones (bcnsoft, Chess Suite, Flexxus, Gauss Supply, Kontto, Pracsys) (comparar) | Nuevo · comparación · Gauss Supply · palabra «sistema para distribuidora de alimentos» · gs-01 (y gs-03) |
+| 2026-12-16 | erp-para-distribuidoras-argentina | Enlace a la guía nueva con el texto «sistema para distribuidora de alimentos» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
