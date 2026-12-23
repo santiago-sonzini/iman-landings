@@ -74,3 +74,5 @@ Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-11-23: /recursos/mejor-chatbot-para-whatsapp/ (solo Search Console: la sesión de Bing Webmaster venció). /recursos/que-es-control-de-stock/ y /recursos/mejores-software-contables-argentina/ ya estaban indexadas en Google, no se pidieron
 - 2026-11-30: /recursos/modelo-de-negocio-de-suscripcion/ (solo Search Console: la sesión de Bing Webmaster sigue vencida). /recursos/app-de-pedidos-gratis/ y /recursos/que-es-la-automatizacion-contable/ ya estaban indexadas en Google, no se pidieron
 - 2026-12-07: /recursos/que-es-una-membresia/ (solo Search Console: la sesión de Bing Webmaster sigue vencida). /recursos/sistema-para-restaurante-gratuito/ y /recursos/como-hacer-pedidos-a-proveedores/ ya estaban indexadas en Google, no se pidieron
+
+| 2026-12-23 | ia-para-restaurantes | Aclaración de disponibilidad de Meta Business Agent por mercado, con fuente oficial | Actualización de guía existente |

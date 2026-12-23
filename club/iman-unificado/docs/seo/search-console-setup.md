@@ -1,5 +1,12 @@
 # Search Console: configuración confirmada
 
+## Seguimiento del 23 de diciembre de 2026
+
+Inicio canónico https://iman.ar/ y las tres páginas www de Fidelización, Comercios y Automatizaciones figuran indexadas en la inspección de URLs. La variante https://www.iman.ar/ figura como alternativa con canonical adecuada hacia https://iman.ar/. Sitemap correcto, última lectura 23/12, 55 URLs descubiertas. Sin nuevas solicitudes ni cambios de DNS.
+
+Se aclaró en la guía de IA para restaurantes la disponibilidad por mercado de Meta Business Agent.
+
+
 ## Seguimiento del 10 de octubre de 2026
 
 Inicio, Fidelización, Comercios y Automatizaciones confirman «La URL está en Google» y «La página está indexada». El sitemap sigue Correcto, leído el 8/10, con 21 URLs descubiertas frente a 22 del sitemap actual. Sin cambios en los totales del dominio ni evidencia nueva de fallo; no se reenviaron solicitudes ni se modificó DNS. Evidencia privada: `docs/seo/private/2026-10-10-search-console/`.

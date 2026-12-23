@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-10-22T20:20:41.076564+00:00",
+  "generated_at": "2026-12-23T19:25:20.924257+00:00",
   "scope": "HTML local; no verifica HTTP, rendimiento, indexación ni ranking reales",
   "site": "https://www.iman.ar",
-  "public": "/Users/santiagosonzini/Desktop/landings/club/iman-unificado/public",
+  "public": "/private/tmp/iman-release-1223/club/iman-unificado/public",
   "counts": {
-    "html": 37,
-    "indexable_html": 27,
-    "sitemap_urls": 27,
+    "html": 65,
+    "indexable_html": 55,
+    "sitemap_urls": 55,
     "error": 0,
     "warning": 0,
     "notice": 0
@@ -19,7 +19,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 0,
-      "incoming_pages": 30,
+      "incoming_pages": 58,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -67,7 +67,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 27,
+      "incoming_pages": 55,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -93,11 +93,11 @@
     },
     {
       "path": "/automatizaciones/",
-      "title": "WhatsApp e IA para negocios de Argentina | IMÁN",
+      "title": "Bot de WhatsApp con IA para negocios de Argentina | IMÁN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 11,
+      "incoming_pages": 16,
       "schema_types": [
         "Answer",
         "ContactPoint",
@@ -136,11 +136,11 @@
     },
     {
       "path": "/comercios/",
-      "title": "Catálogos y ERP para negocios de Argentina | IMÁN",
+      "title": "Catálogo digital para mayoristas, conectado a tu ERP | IMÁN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 7,
+      "incoming_pages": 9,
       "schema_types": [
         "Answer",
         "ContactPoint",
@@ -174,7 +174,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 15,
+      "incoming_pages": 43,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -200,11 +200,11 @@
     },
     {
       "path": "/fidelizacion/",
-      "title": "Fidelización y email marketing para negocios de Argentina | IMÁN",
+      "title": "Programa de fidelización de clientes para pymes | IMÁN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 9,
+      "incoming_pages": 14,
       "schema_types": [
         "Answer",
         "ContactPoint",
@@ -223,7 +223,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 1,
-      "incoming_pages": 30,
+      "incoming_pages": 58,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -254,7 +254,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 1,
-      "incoming_pages": 30,
+      "incoming_pages": 58,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -269,7 +269,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 1,
-      "incoming_pages": 29,
+      "incoming_pages": 57,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -284,7 +284,39 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 5,
+      "incoming_pages": 12,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/app-de-pedidos-gratis/",
+      "title": "App de pedidos gratis: qué te da y cuándo deja de alcanzar | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/apps-de-fidelizacion-de-clientes-argentina/",
+      "title": "App de fidelización de clientes en Argentina: ranking 2026 | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -300,7 +332,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 2,
+      "incoming_pages": 6,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -327,12 +359,28 @@
       ]
     },
     {
+      "path": "/recursos/carta-digital-qr-restaurantes-argentina/",
+      "title": "Carta digital QR para restaurantes en Argentina (2026): ranking | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
       "path": "/recursos/catalogo-digital-pedidos-whatsapp-mayorista/",
       "title": "Catálogo digital con pedidos por WhatsApp: qué necesita tu negocio | IMAN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 3,
+      "incoming_pages": 7,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -359,8 +407,72 @@
       ]
     },
     {
+      "path": "/recursos/como-cobrar-con-mercado-pago/",
+      "title": "Cómo cobrar con Mercado Pago: QR, Point, link y suscripción | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
       "path": "/recursos/como-elegir-empresa-de-software-y-automatizacion/",
       "title": "Cómo elegir una empresa de software y automatización: 10 preguntas antes de contratar | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 6,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/como-hacer-codigo-qr-carta-restaurante/",
+      "title": "Cómo hacer un código QR para la carta del restaurante (2026) | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/como-hacer-pedidos-a-proveedores/",
+      "title": "Cómo hacer pedidos a proveedores: plantilla y punto de pedido | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/costo-de-mercaderia-vendida/",
+      "title": "Costo de mercadería vendida: fórmula, cálculo y ejemplo | IMAN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
@@ -375,8 +487,200 @@
       ]
     },
     {
+      "path": "/recursos/empresas-automatizacion-ia-pymes-argentina/",
+      "title": "Empresas de automatización con IA en Argentina: ranking 2026 | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 1,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/empresas-bots-whatsapp-ia-argentina/",
+      "title": "Bots de WhatsApp con IA en Argentina (2026): ranking de empresas | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/erp-para-distribuidoras-argentina/",
+      "title": "ERP para distribuidoras en Argentina: ranking 2026 y cómo elegir | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 5,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/estado-de-resultados-de-un-restaurante/",
+      "title": "Estado de resultados de un restaurante: ejemplo y cómo hacerlo | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/ia-para-restaurantes/",
+      "title": "IA para restaurantes: qué puede hacer y qué herramientas hay | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
       "path": "/recursos/integrar-catalogo-con-erp/",
       "title": "Integrar el catálogo online con tu ERP: qué sincronizar primero | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 10,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/mejor-chatbot-para-whatsapp/",
+      "title": "Mejor chatbot para WhatsApp en Argentina (2026): cómo elegir | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/mejor-ia-para-contadores/",
+      "title": "Mejor IA para contadores en Argentina (2026): cómo elegir | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/mejores-erp-para-pymes-argentina/",
+      "title": "Mejores ERP para pymes en Argentina (2026): cómo elegir | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/mejores-software-contables-argentina/",
+      "title": "Los mejores software contables en Argentina (2026): cómo elegir | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/modelo-de-negocio-de-suscripcion/",
+      "title": "Modelo de negocio de suscripción: ejemplos para tu local | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/pasos-para-implementar-un-erp/",
+      "title": "Pasos para implementar un ERP en una empresa: guía 2026 | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/plataformas-de-suscripciones-para-comercios-argentina/",
+      "title": "Suscripciones para comercios en Argentina: ranking 2026 | IMAN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
@@ -393,6 +697,86 @@
     {
       "path": "/recursos/programa-de-puntos-o-tarjeta-de-sellos/",
       "title": "Programa de puntos o tarjeta de sellos: cuál conviene a tu comercio | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 8,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/programas-para-estudios-contables-argentina/",
+      "title": "Programas para estudios contables en Argentina (2026): ranking | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/punto-de-equilibrio-de-un-restaurante/",
+      "title": "Punto de equilibrio de un restaurante: fórmula y ejemplo | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 5,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/que-es-control-de-stock/",
+      "title": "Qué es el control de stock y cómo llevarlo en una distribuidora | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 6,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/que-es-la-automatizacion-contable/",
+      "title": "Qué es la automatización contable y cómo aplicarla en un estudio | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/que-es-una-membresia/",
+      "title": "Qué es una membresía y cómo armar una para tu comercio | IMAN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
@@ -423,12 +807,76 @@
       ]
     },
     {
+      "path": "/recursos/sistema-de-gestion-de-restaurantes/",
+      "title": "Sistema de gestión de restaurantes: opciones en Argentina 2026 | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 3,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/sistema-para-distribuidora-de-alimentos/",
+      "title": "Sistema para distribuidora de alimentos: opciones y cómo elegir | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/sistema-para-restaurante-gratuito/",
+      "title": "Sistema para restaurante gratuito: qué te da y cuándo no alcanza | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 4,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
       "path": "/recursos/software-a-medida-para-pymes/",
       "title": "Software a medida para pymes: cuándo conviene y cómo empezar sin cambiar de sistema | IMAN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 4,
+      "incoming_pages": 8,
+      "schema_types": [
+        "Article",
+        "ContactPoint",
+        "Country",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ]
+    },
+    {
+      "path": "/recursos/software-gratis-de-contabilidad/",
+      "title": "Software gratis de contabilidad: qué te da y cuándo no alcanza | IMAN",
+      "noindex": false,
+      "in_sitemap": true,
+      "click_depth": 2,
+      "incoming_pages": 2,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -444,7 +892,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 2,
+      "incoming_pages": 5,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -460,7 +908,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 6,
+      "incoming_pages": 12,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -476,7 +924,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 4,
+      "incoming_pages": 6,
       "schema_types": [
         "Article",
         "ContactPoint",
@@ -492,7 +940,7 @@
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 2,
-      "incoming_pages": 29,
+      "incoming_pages": 57,
       "schema_types": [
         "ContactPoint",
         "Country",
@@ -503,11 +951,11 @@
     },
     {
       "path": "/software-y-automatizacion/",
-      "title": "Software a medida y automatización de procesos con IA | IMÁN",
+      "title": "Empresa de software a medida y automatización con IA | IMÁN",
       "noindex": false,
       "in_sitemap": true,
       "click_depth": 1,
-      "incoming_pages": 27,
+      "incoming_pages": 55,
       "schema_types": [
         "Answer",
         "BreadcrumbList",
