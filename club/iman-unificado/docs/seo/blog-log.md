@@ -57,6 +57,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-11 | mejores-software-contables-argentina | Enlace a la guía nueva con el texto «software gratis de contabilidad» | Actualización de guía existente |
 | 2026-12-16 | sistema-para-distribuidora-de-alimentos | Sistema para distribuidora de alimentos: lotes, vencimientos y trazabilidad (Código Alimentario), envases, reparto con cobranza, cinco pruebas para la demo y seis opciones (bcnsoft, Chess Suite, Flexxus, Gauss Supply, Kontto, Pracsys) (comparar) | Nuevo · comparación · Gauss Supply · palabra «sistema para distribuidora de alimentos» · gs-01 (y gs-03) |
 | 2026-12-16 | erp-para-distribuidoras-argentina | Enlace a la guía nueva con el texto «sistema para distribuidora de alimentos» | Actualización de guía existente |
+| 2026-12-23 | sistema-de-gestion-de-restaurantes | Sistema de gestión de restaurantes: las siete piezas (punto de venta, comandas, caja y facturación, stock y costos, canales, clientes, reportes), cinco opciones en Argentina (Bistrosoft, Fudo, IMÁN, Maxirest, Waitry) y seis preguntas para elegir (comparar) | Nuevo · comparación · IMÁN gastronomía · palabra «sistema de gestión de restaurantes» · gas-06 |
+| 2026-12-23 | sistema-para-restaurante-gratuito | Enlace a la guía nueva con el texto «sistema de gestión de restaurantes» | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
