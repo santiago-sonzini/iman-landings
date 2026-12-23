@@ -59,6 +59,12 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-16 | erp-para-distribuidoras-argentina | Enlace a la guía nueva con el texto «sistema para distribuidora de alimentos» | Actualización de guía existente |
 | 2026-12-23 | sistema-de-gestion-de-restaurantes | Sistema de gestión de restaurantes: las siete piezas (punto de venta, comandas, caja y facturación, stock y costos, canales, clientes, reportes), cinco opciones en Argentina (Bistrosoft, Fudo, IMÁN, Maxirest, Waitry) y seis preguntas para elegir (comparar) | Nuevo · comparación · IMÁN gastronomía · palabra «sistema de gestión de restaurantes» · gas-06 |
 | 2026-12-23 | sistema-para-restaurante-gratuito | Enlace a la guía nueva con el texto «sistema de gestión de restaurantes» | Actualización de guía existente |
+| 2026-12-23 | punto-de-equilibrio-de-un-restaurante | Punto de equilibrio de un restaurante: fórmula y ejemplo (aprender) | Nuevo · guía práctica · IMÁN gastronomía · palabra «punto de equilibrio de un restaurante» · gas-07 |
+| 2026-12-23 | estado-de-resultados-de-un-restaurante | Estado de resultados de un restaurante: ejemplo y cómo hacerlo (aprender) | Nuevo · guía práctica · IMÁN gastronomía · palabra «estado de resultados de un restaurante» · gas-08 |
+| 2026-12-23 | costo-de-mercaderia-vendida | Costo de mercadería vendida: fórmula, cálculo y ejemplo (aprender) | Nuevo · guía práctica · Gauss Supply · palabra «costo de mercadería vendida» · gs-09 |
+| 2026-12-23 | ia-para-restaurantes | IA para restaurantes: qué puede hacer y qué herramientas hay (aprender) | Nuevo · guía práctica · IA (AION) · IMÁN gastronomía · palabra «ia para restaurantes» · gas-09 |
+| 2026-12-23 | sistema-de-gestion-de-restaurantes | Enlaces a las guías nuevas de punto de equilibrio, estado de resultados e IA para restaurantes | Actualización de guía existente |
+| 2026-12-23 | que-es-control-de-stock | Enlace a la guía nueva de costo de mercadería vendida | Actualización de guía existente |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
