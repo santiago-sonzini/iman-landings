@@ -65,6 +65,8 @@ Una fila por pieza publicada o actualizada. Cada artículo responde una pregunta
 | 2026-12-23 | ia-para-restaurantes | IA para restaurantes: qué puede hacer y qué herramientas hay (aprender) | Nuevo · guía práctica · IA (AION) · IMÁN gastronomía · palabra «ia para restaurantes» · gas-09 |
 | 2026-12-23 | sistema-de-gestion-de-restaurantes | Enlaces a las guías nuevas de punto de equilibrio, estado de resultados e IA para restaurantes | Actualización de guía existente |
 | 2026-12-23 | que-es-control-de-stock | Enlace a la guía nueva de costo de mercadería vendida | Actualización de guía existente |
+| 2026-12-25 | rotacion-de-stock | Rotación de stock: fórmula, cálculo en días y ejemplo (aprender) | Nuevo · guía práctica · Gauss Supply · palabra «rotación de stock» · gs-11 |
+| 2026-12-25 | costo-de-mercaderia-vendida, que-es-control-de-stock | Enlace a la guía nueva con el texto «rotación de stock» | Actualización de guías existentes |
 
 Indexación pedida en Search Console (una vez por URL, no repetir):
 - 2026-10-22: /software-y-automatizacion/, /recursos/software-a-medida-para-pymes/, /recursos/zapier-make-n8n-o-desarrollo-a-medida/, /recursos/como-elegir-empresa-de-software-y-automatizacion/
